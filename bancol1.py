@@ -6,6 +6,7 @@ cadastro = {}
 senha = {
    "senha_usuario":1212
 }
+
 import re
 while(True):
     print("\nbanco naster")
